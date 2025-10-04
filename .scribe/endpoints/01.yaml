@@ -1,0 +1,378 @@
+name: 'Gestión de Usuarios'
+description: |-
+
+  APIs para gestión de usuarios: crear, listar, actualizar y eliminar.
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/usuarios
+    metadata:
+      groupName: 'Gestión de Usuarios'
+      groupDescription: |-
+
+        APIs para gestión de usuarios: crear, listar, actualizar y eliminar.
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Listar usuarios'
+      description: 'Retorna todos los usuarios registrados.'
+      authenticated: false
+      deprecated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          [
+            {
+               "id": 1,
+               "nombre": "Juan Pérez",
+               "email": "juan@example.com",
+               "saldo": 1000.00
+            }
+          ]
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - POST
+    uri: api/usuarios
+    metadata:
+      groupName: 'Gestión de Usuarios'
+      groupDescription: |-
+
+        APIs para gestión de usuarios: crear, listar, actualizar y eliminar.
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Crear usuario'
+      description: 'Crea un nuevo usuario con nombre, email y saldo inicial.'
+      authenticated: false
+      deprecated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      nombre:
+        name: nombre
+        description: 'Nombre del usuario.'
+        required: true
+        example: 'Juan Pérez'
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        custom: []
+      email:
+        name: email
+        description: 'Email del usuario.'
+        required: true
+        example: juan@example.com
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        custom: []
+      saldo:
+        name: saldo
+        description: 'Saldo inicial del usuario.'
+        required: true
+        example: '1000.00'
+        type: decimal
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        custom: []
+    cleanBodyParameters:
+      nombre: 'Juan Pérez'
+      email: juan@example.com
+      saldo: '1000.00'
+    fileParameters: []
+    responses:
+      -
+        status: 201
+        content: |-
+          {
+            "id": 1,
+            "nombre": "Juan Pérez",
+            "email": "juan@example.com",
+            "saldo": 1000.00
+          }
+        headers: []
+        description: ''
+        custom: []
+      -
+        status: 422
+        content: |-
+          {
+            "errores": {
+              "email": ["El email ya existe."]
+            }
+          }
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - GET
+    uri: 'api/usuarios/{id}'
+    metadata:
+      groupName: 'Gestión de Usuarios'
+      groupDescription: |-
+
+        APIs para gestión de usuarios: crear, listar, actualizar y eliminar.
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Mostrar usuario'
+      description: 'Obtiene un usuario por su ID.'
+      authenticated: false
+      deprecated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID del usuario.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          {
+            "id": 1,
+            "nombre": "Juan Pérez",
+            "email": "juan@example.com",
+            "saldo": 1000.00
+          }
+        headers: []
+        description: ''
+        custom: []
+      -
+        status: 404
+        content: |-
+          {
+            "error": "Usuario con ID {id} no encontrado"
+          }
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - PUT
+      - PATCH
+    uri: 'api/usuarios/{id}'
+    metadata:
+      groupName: 'Gestión de Usuarios'
+      groupDescription: |-
+
+        APIs para gestión de usuarios: crear, listar, actualizar y eliminar.
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Actualizar usuario'
+      description: 'Actualiza los datos de un usuario existente.'
+      authenticated: false
+      deprecated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID del usuario.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      nombre:
+        name: nombre
+        description: 'Nombre del usuario.'
+        required: false
+        example: 'Juan Pérez'
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        custom: []
+      email:
+        name: email
+        description: 'Email del usuario.'
+        required: false
+        example: juan@example.com
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        custom: []
+      saldo:
+        name: saldo
+        description: 'Saldo del usuario.'
+        required: false
+        example: '1200.00'
+        type: decimal
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        custom: []
+    cleanBodyParameters:
+      nombre: 'Juan Pérez'
+      email: juan@example.com
+      saldo: '1200.00'
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          {
+            "id": 1,
+            "nombre": "Juan Pérez",
+            "email": "juan@example.com",
+            "saldo": 1200.00
+          }
+        headers: []
+        description: ''
+        custom: []
+      -
+        status: 404
+        content: |-
+          {
+            "error": "Usuario con ID {id} no encontrado"
+          }
+        headers: []
+        description: ''
+        custom: []
+      -
+        status: 422
+        content: |-
+          {
+            "errores": {
+              "email": ["El email ya existe."]
+            }
+          }
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - DELETE
+    uri: 'api/usuarios/{id}'
+    metadata:
+      groupName: 'Gestión de Usuarios'
+      groupDescription: |-
+
+        APIs para gestión de usuarios: crear, listar, actualizar y eliminar.
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Eliminar usuario'
+      description: 'Elimina un usuario por ID.'
+      authenticated: false
+      deprecated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'ID del usuario.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        custom: []
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          {
+            "mensaje": "Usuario con ID {id} eliminado"
+          }
+        headers: []
+        description: ''
+        custom: []
+      -
+        status: 404
+        content: |-
+          {
+            "error": "Usuario con ID {id} no encontrado"
+          }
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+    custom: []
