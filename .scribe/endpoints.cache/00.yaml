@@ -14,10 +14,11 @@ endpoints:
       subgroupDescription: ''
       title: ''
       description: ''
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters: []
@@ -62,7 +63,10 @@ endpoints:
     fileParameters: []
     responses: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
@@ -78,10 +82,11 @@ endpoints:
       subgroupDescription: ''
       title: ''
       description: ''
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters: []
@@ -115,7 +120,10 @@ endpoints:
     fileParameters: []
     responses: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
@@ -131,10 +139,11 @@ endpoints:
       subgroupDescription: ''
       title: ''
       description: ''
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters: []
@@ -146,8 +155,8 @@ endpoints:
     fileParameters: []
     responses:
       -
-        status: 401
-        content: '{"error":"No est\u00e1s autenticado o el token es inv\u00e1lido"}'
+        status: 200
+        content: '{"id":1,"name":"Test","email":"test@test.com","created_at":"2025-10-04T04:33:12.000000Z","updated_at":"2025-10-04T04:33:12.000000Z"}'
         headers:
           cache-control: 'no-cache, private'
           content-type: application/json
@@ -155,7 +164,10 @@ endpoints:
         description: null
         custom: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
@@ -171,10 +183,11 @@ endpoints:
       subgroupDescription: ''
       title: ''
       description: ''
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters: []
@@ -186,7 +199,10 @@ endpoints:
     fileParameters: []
     responses: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null

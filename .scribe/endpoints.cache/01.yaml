@@ -18,10 +18,11 @@ endpoints:
       subgroupDescription: ''
       title: 'Listar usuarios'
       description: 'Retorna todos los usuarios registrados.'
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters: []
@@ -47,7 +48,10 @@ endpoints:
         description: ''
         custom: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
@@ -65,10 +69,11 @@ endpoints:
       subgroupDescription: ''
       title: 'Crear usuario'
       description: 'Crea un nuevo usuario con nombre, email y saldo inicial.'
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters: []
@@ -136,7 +141,10 @@ endpoints:
         description: ''
         custom: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
@@ -154,10 +162,11 @@ endpoints:
       subgroupDescription: ''
       title: 'Mostrar usuario'
       description: 'Obtiene un usuario por su ID.'
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters:
@@ -201,7 +210,10 @@ endpoints:
         description: ''
         custom: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
@@ -220,10 +232,11 @@ endpoints:
       subgroupDescription: ''
       title: 'Actualizar usuario'
       description: 'Actualiza los datos de un usuario existente.'
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters:
@@ -311,7 +324,10 @@ endpoints:
         description: ''
         custom: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
@@ -329,10 +345,11 @@ endpoints:
       subgroupDescription: ''
       title: 'Eliminar usuario'
       description: 'Elimina un usuario por ID.'
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters:
@@ -373,7 +390,10 @@ endpoints:
         description: ''
         custom: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null

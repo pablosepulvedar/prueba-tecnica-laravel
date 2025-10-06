@@ -1,4 +1,4 @@
-# Proyecto Laravel - Prueba Técnica
+# 🧩 Prueba Técnica - API de Usuarios y Transacciones
 
 Este repositorio contiene la implementación de la prueba técnica solicitada, incluyendo gestión de usuarios, transacciones, autenticación y exportación CSV.
 
@@ -19,8 +19,8 @@ Este repositorio contiene la implementación de la prueba técnica solicitada, i
 
 1. **Clonar el repositorio**
     ```bash
-    git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
-    cd TU_REPOSITORIO
+    git clone https://github.com/psepulveda/prueba-tecnica-laravel.git
+    cd prueba-tecnica-laravel
 2. **Instalar dependencias**
     ```bash
     composer install
@@ -59,10 +59,58 @@ Ejemplo:
 Por defecto, estará disponible en:
 http://localhost:8000
 
-7. **Documentación API**
-Generada con Laravel Scribe en:
-http://localhost:8000/docs
+---
+# 📚 Documentación de la API
+La documentación de la API está generada automáticamente con **Laravel Scribe** y se encuentra disponible en:
 
+🔗 [Documentación API](http://localhost:8000/docs)  
+
+Desde ahí podrás:
+- Ver todos los endpoints disponibles.
+- Consultar parámetros y respuestas.
+- Probar los endpoints con el botón **"Try it out"**.
+- Descargar la colección Postman y el archivo OpenAPI.
+
+### Archivos generados
+- Blade docs: `resources/views/scribe/`
+- Assets: `public/vendor/scribe/`
+- Colección Postman: `storage/app/private/scribe/collection.json`
+- OpenAPI spec: `storage/app/private/scribe/openapi.yaml`
+---
+# 🔑 Autenticación
+La API utiliza Laravel Sanctum para proteger rutas sensibles.
+1. Registrar un usuario
+
+        POST /api/register
+        {
+            "name": "Juan Pérez",
+            "email": "juan@example.com",
+            "password": "12345678"
+        }
+2. Inicir sesión
+
+        POST /api/login
+        {
+        "email": "juan@example.com",
+        "password": "12345678"
+        }
+La respuesta devuelve un token que debe enviarse en las rutas protegidas:
+
+    Authorization: Bearer TU_TOKEN_AQUI
+---
+# 🌐 Endpoints principales
+| Método | Ruta                        | Descripción             | Protegida |
+| ------ | --------------------------- | ----------------------- | --------- |
+| POST   | /api/register               | Registrar usuario       | ❌         |
+| POST   | /api/login                  | Iniciar sesión          | ❌         |
+| GET    | /api/usuarios               | Listar usuarios         | ✅         |
+| POST   | /api/usuarios               | Crear usuario           | ✅         |
+| PUT    | /api/usuarios/{id}          | Actualizar usuario      | ✅         |
+| DELETE | /api/usuarios/{id}          | Eliminar usuario        | ✅         |
+| POST   | /api/transacciones          | Registrar transferencia | ✅         |
+| GET    | /api/transacciones/resumen  | Totales y promedios     | ✅         |
+| GET    | /api/transacciones/exportar | Exportar CSV            | ✅         |
+---
 # 🔍 Caso Práctico 2 de Análisis
 **Escenario:**
 Los usuarios reportan que el sistema permite hacer más de 5.000 USD en transferencias diarias.

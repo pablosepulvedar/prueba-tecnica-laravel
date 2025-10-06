@@ -18,10 +18,11 @@ endpoints:
       subgroupDescription: ''
       title: 'Exportar transacciones a CSV'
       description: 'Genera un archivo CSV con todas las transacciones.'
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters: []
@@ -39,7 +40,10 @@ endpoints:
         description: ''
         custom: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
@@ -57,10 +61,11 @@ endpoints:
       subgroupDescription: ''
       title: 'Resumen de transacciones'
       description: 'Retorna el total transferido y el promedio por usuario emisor.'
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters: []
@@ -82,7 +87,10 @@ endpoints:
         description: ''
         custom: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
@@ -100,10 +108,11 @@ endpoints:
       subgroupDescription: ''
       title: 'Listar transacciones'
       description: 'Devuelve todas las transacciones registradas.'
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters: []
@@ -130,7 +139,10 @@ endpoints:
         description: ''
         custom: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
@@ -148,10 +160,11 @@ endpoints:
       subgroupDescription: ''
       title: 'Crear transacción'
       description: 'Registra una transferencia entre usuarios.'
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters: []
@@ -229,7 +242,10 @@ endpoints:
         description: ''
         custom: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
@@ -247,10 +263,11 @@ endpoints:
       subgroupDescription: ''
       title: 'Mostrar transacción'
       description: 'Obtiene una transacción por su ID.'
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters:
@@ -295,7 +312,10 @@ endpoints:
         description: ''
         custom: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
@@ -314,10 +334,11 @@ endpoints:
       subgroupDescription: ''
       title: 'Actualizar transacción'
       description: 'Modifica el monto de una transacción existente.'
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters:
@@ -384,7 +405,10 @@ endpoints:
         description: ''
         custom: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
@@ -402,10 +426,11 @@ endpoints:
       subgroupDescription: ''
       title: 'Eliminar transacción'
       description: 'Elimina una transacción por ID.'
-      authenticated: false
+      authenticated: true
       deprecated: false
       custom: []
     headers:
+      Authorization: 'Bearer {YOUR_AUTH_TOKEN}'
       Content-Type: application/json
       Accept: application/json
     urlParameters:
@@ -446,7 +471,10 @@ endpoints:
         description: ''
         custom: []
     responseFields: []
-    auth: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer Bearer 2|LMaCvltgXuBPnY1qbMv9XCdAsK6Nr9rPv4UFQLby92ad8721'
     controller: null
     method: null
     route: null
